@@ -3,7 +3,7 @@
 <h2>👨‍💻 IT SUPPORT / HELPDESK PROJECTS:</h2>
 
 - <b>Active Directory HomeLab(Active Directory)</b>
-  - Active Directory Creation(https://github.com/SeyiXheyii/LABURL)
+  - Active Directory Creation(https://github.com/SeyiXheyii/Active-Directory-HomeLab)
  
 <h2> CERTIFICATION:</h2>
   - Google Cyber Professional Certificate(https://coursera.org/share/2ffb66f2a6d81c966dcb750828d12924)
