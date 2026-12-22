@@ -9,6 +9,7 @@
   
   - Servicedesk-simulator First Line certificate(https://servicedesk-simulator.com/verify/PvuuBT1oFZNukGYTiEcAEaJcpQu2/first_line_support)
   - Google Cyber Professional Certificate(https://coursera.org/share/2ffb66f2a6d81c966dcb750828d12924)
+  - Sysdesk.com First Line Certificate(https://sysdesks.com/verify/2136342d-b6a3-435b-b75e-c8874cb15878)
 
   
 
